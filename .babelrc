@@ -1,0 +1,16 @@
+{
+  "plugins": [
+    ["lodash", {
+      "id": ["ramda", "ramda-adjunct", "recompose", "redux"]
+    }]
+  ],
+  "env": {
+    "commonjs": {
+      "plugins": [
+        ["@babel/plugin-transform-modules-commonjs", { "loose": true }]
+      ]
+    },
+    "es": {
+    }
+  }
+}
